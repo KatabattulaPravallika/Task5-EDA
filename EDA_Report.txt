@@ -1,0 +1,43 @@
+Exploratory Data Analysis (EDA) on Titanic Dataset
+
+Dataset:
+Titanic Dataset
+
+Tools Used:
+
+* Python
+* Pandas
+* Matplotlib
+* Seaborn
+
+Findings:
+
+1. Dataset contains 891 passenger records.
+
+2. Missing Values:
+
+   * Age: 177 missing values
+   * Cabin: 687 missing values
+   * Embarked: 2 missing values
+
+3. Survival Analysis:
+
+   * Survived: 342 passengers
+   * Not Survived: 549 passengers
+
+4. Age Distribution:
+
+   * Most passengers were between 20 and 40 years old.
+
+5. Fare Analysis:
+
+   * Fare values contain several outliers.
+   * Most passengers paid relatively low fares.
+
+6. Correlation Analysis:
+
+   * Passenger class showed a relationship with survival.
+   * Fare and class influenced passenger outcomes.
+
+Conclusion:
+The Titanic dataset shows clear patterns related to passenger demographics, ticket class, and survival outcomes. Visualizations helped identify missing data, distributions, outliers, and relationships among variables.
